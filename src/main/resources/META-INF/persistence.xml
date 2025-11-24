@@ -1,0 +1,33 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
+             version="3.0">
+  <persistence-unit name="my-persistence-unit">
+    <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+    <class>org.example.entities.dependent.onetoone.Usuario</class>
+    <class>org.example.entities.dependent.onetoone.Perfil</class>
+    <!-- <class>org.example.entities.Empleado</class>
+    <class>org.example.entities.Oficina</class>
+    <class>org.example.entities.Factura</class>
+    <class>org.example.entities.LineaFactura</class>
+    <class>org.example.entities.Autor</class>
+    <class>org.example.entities.Libro</class>
+    <class>org.example.entities.Pedido</class>
+    <class>org.example.entities.Cliente</class>
+    <class>org.example.entities.Estudiante</class>
+    <class>org.example.entities.Curso</class>
+    <class>org.example.entities.Comentario</class>
+    <class>org.example.entities.Post</class>-->
+    <properties>
+      <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/my_db"/>
+      <property name="jakarta.persistence.jdbc.user" value="postgres"/>
+      <property name="jakarta.persistence.jdbc.password" value="password123"/>
+      <property name="hibernate.hbm2ddl.auto" value="create-drop"/>
+      <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+      <property name="hibernate.show_sql" value="true"/>
+      <property name="hibernate.format_sql" value="true"/>
+    </properties>
+  </persistence-unit>
+</persistence>
